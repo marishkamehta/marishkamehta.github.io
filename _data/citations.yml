@@ -1,9 +1,9 @@
 metadata:
-  last_updated: '2026-12-01'
+  last_updated: '2026-12-11'
   summary:
     h_index: 8
     i10_index: 7
-    total_citations: 860
+    total_citations: 868
 papers:
   1yN0-N8AAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -18,7 +18,7 @@ papers:
     title: Rule based classification approach for mapping land degradation
     year: '2013'
   1yN0-N8AAAAJ:9yKSN-GCB0IC:
-    citations: 635
+    citations: 640
     title: 'On what motivates us: a detailed review of intrinsic v. extrinsic motivation'
     year: '2022'
   1yN0-N8AAAAJ:IjCSPb-OGe4C:
@@ -38,7 +38,7 @@ papers:
     title: 'Attenuated learning rates for negative outcomes in substance use disorders: A replication and extension of prior longitudinal computational modeling results'
     year: '2026'
   1yN0-N8AAAAJ:Tyk-4Ss8FVUC:
-    citations: 10
+    citations: 11
     title: 'Intrinsic and extrinsic control impact motivation and outcome sensitivity: the role of anhedonia, stress, and anxiety'
     year: '2024'
   1yN0-N8AAAAJ:UebtZRa9Y70C:
@@ -98,6 +98,6 @@ papers:
     title: 256. Investigating the Neural Encoding of Reward Prediction Errors and Anhedonia Using 7-Tesla MRI
     year: '2025'
   1yN0-N8AAAAJ:zYLM7Y9cAGgC:
-    citations: 114
+    citations: 116
     title: The empirical status of predictive coding and active inference
     year: '2024'
